@@ -11,7 +11,12 @@
   <h1>Política de privacidad de Vendelina</h1>
   <p class="small">Última actualización: 26 de diciembre de 2026</p>
 
-  <p>Vendelina es una app Android para registrar ventas, gastos y ganancias de un negocio. No tiene servidores propios, no muestra publicidad y no usa herramientas de seguimiento. Puedes usarla sin cuenta o, si quieres, entrar con Google para guardar copias en tu propio Google Drive. <strong>Quien desarrolla Vendelina no recibe los datos de tu negocio ni puede ver tus copias.</strong></p>
+  <p>Vendelina es una app Android para registrar ventas, gastos y ganancias de un negocio. No muestra publicidad, no usa herramientas de seguimiento y no vende datos. Lo que pasa con tus datos depende de cómo la uses:</p>
+  <ul>
+    <li><strong>Sin cuenta:</strong> todo se queda en tu teléfono.</li>
+    <li><strong>Si entras con Google:</strong> tu nombre, tu correo y el enlace a tu foto de perfil se registran en el servicio de acceso de Vendelina. Si además activas las copias, se guardan en tu propio Google Drive y quien desarrolla Vendelina no puede verlas.</li>
+    <li><strong>Si compartes un negocio:</strong> los datos de ese negocio se guardan en la nube de Vendelina, en Estados Unidos. Los ven las personas que invites, y <strong>quien desarrolla Vendelina podría acceder a ellos</strong>. Los negocios que no compartes no se suben.</li>
+  </ul>
 
   <h2>1. Datos guardados en tu teléfono</h2>
   <p>Los negocios, productos y sus fotos, ventas, gastos, cierres de caja y clientes (nombre, teléfono si lo escribes, y lo que deben) se guardan en el espacio privado de la app en tu teléfono. Si no entras con Google, la app no los envía por su cuenta a ningún sitio. Están excluidos de la copia automática de Android.</p>
@@ -19,43 +24,67 @@
 
   <h2>2. Si entras con Google (opcional)</h2>
   <ul>
-    <li><strong>Qué datos de Google usa:</strong> tu nombre y tu correo, para mostrar con qué cuenta entraste y firmar la auditoría. Se guardan en tu teléfono. Vendelina no ve ni guarda tu contraseña.</li>
+    <li><strong>Qué datos de Google usa:</strong> tu nombre, tu correo y el enlace a tu foto de perfil, que Google entrega junto con ellos y la app no muestra. Sirven para mostrar con qué cuenta entraste, firmar la auditoría y saber qué negocios comparten contigo. Vendelina no ve ni guarda tu contraseña.</li>
+    <li><strong>Dónde se guardan:</strong> en tu teléfono y en Firebase Authentication, el servicio de Google que comprueba quién eres. Funciona en Estados Unidos y registra también la dirección IP y el tipo de dispositivo, por seguridad. Según Google, las direcciones IP se conservan unas semanas.</li>
+  </ul>
+
+  <h3>Copias en tu Google Drive</h3>
+  <p>Son opcionales. Google te pide el permiso solo cuando decides guardar o buscar copias.</p>
+  <ul>
     <li><strong>Qué puede hacer en tu Drive:</strong> ver, crear, modificar y borrar solo los archivos que usas con Vendelina. No puede ver el resto de tu Drive.</li>
-    <li><strong>Qué guarda allí:</strong> una copia completa de la app en la carpeta <strong>Vendelina</strong>, con tus negocios, ventas, gastos, fotos de productos, clientes y la auditoría. Se hace sola cuando hay cambios y la app tiene internet, y también cuando pulsas «Guardar ahora».</li>
+    <li><strong>Qué guarda allí:</strong> una copia completa de la app en la carpeta <strong>Vendelina</strong>, con tus negocios, ventas, gastos, fotos de productos, clientes y la auditoría. Incluye los negocios que otras personas comparten contigo. Se hace sola cuando hay cambios y la app tiene internet, y también cuando pulsas «Guardar ahora».</li>
     <li><strong>Cuánto tiempo:</strong> se conservan las últimas 14 copias de cada teléfono, una por día de uso. Las anteriores pasan a la papelera de tu Drive.</li>
-    <li><strong>Con quién se comparte:</strong> con nadie más. La copia va directamente de tu teléfono a Google, por una conexión cifrada. Vendelina no la cifra aparte, así que quien pueda entrar en tu cuenta de Google podrá leerla. Los datos de Google no se venden ni se usan para publicidad.</li>
+    <li><strong>Con quién se comparte:</strong> con nadie. La copia va directamente de tu teléfono a Google, por una conexión cifrada. Vendelina no la cifra aparte, así que quien pueda entrar en tu cuenta de Google podrá leerla. Los datos de Google no se venden ni se usan para publicidad.</li>
   </ul>
   <p>Google muestra a quien desarrolla la app estadísticas de uso del servicio, como el número de conexiones, sin el contenido de las copias. Mientras el acceso con Google esté en pruebas, quien desarrolla la app también tiene el correo de las personas a las que autoriza a probarlo. A lo que guardas en Drive se le aplica la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</p>
-  <p><strong>Para dejar de usarlo:</strong> pulsa «Cerrar sesión» en Más &gt; Cuenta de Google. La app deja de hacer copias y pide a Google retirar el permiso. También puedes retirarlo en <a href="https://myaccount.google.com/linkedapps">los ajustes de tu cuenta de Google</a>. Tus copias siguen en tu Drive hasta que las borres.</p>
+  <p><strong>Para dejar de usarlo:</strong> pulsa «Cerrar sesión» en Más &gt; Cuenta de Google. La app deja de hacer copias y pide a Google retirar el permiso. Tu registro de acceso no se borra al cerrar sesión: mira «Borrar tus datos». También puedes retirar el permiso de Drive en <a href="https://myaccount.google.com/linkedapps">los ajustes de tu cuenta de Google</a>. Tus copias siguen en tu Drive hasta que las borres.</p>
 
-  <h2>3. Permisos del teléfono</h2>
+  <h2>3. Si compartes un negocio (opcional)</h2>
+  <ul>
+    <li><strong>Qué se sube:</strong> todo lo de ese negocio, también lo anterior a compartirlo: productos y fotos, ventas, gastos, cierres de caja, clientes (nombre, teléfono y deudas) y la auditoría, con el nombre y el correo de quien hizo cada cambio. También el correo y el permiso de cada persona invitada.</li>
+    <li><strong>Dónde:</strong> en Cloud Firestore, un servicio de Google, con servidores en Carolina del Sur, Estados Unidos. Los datos viajan y se guardan cifrados por Google. Vendelina no añade otro cifrado, así que Google y quien desarrolla la app tienen los medios técnicos para leerlos.</li>
+    <li><strong>Quién los ve:</strong> el dueño y las personas que invite, con su cuenta de Google. Un administrador puede ver y cambiar datos; alguien con «Solo lectura» puede verlos. Todos ven el correo de los demás.</li>
+    <li><strong>Acceso de quien desarrolla Vendelina:</strong> solo para atender una petición tuya, resolver un fallo o un problema de seguridad, o cumplir una obligación legal. No se usan para publicidad ni se venden.</li>
+    <li><strong>Cuánto tiempo:</strong> mientras el negocio esté compartido. Lo que anulas, corriges o borras deja de verse en la app, pero sigue en el historial de la nube hasta que el dueño deje de compartir el negocio.</li>
+  </ul>
+  <p><strong>Si te invitan:</strong> el dueño escribe tu correo en Vendelina antes de que entres. Si te quita el acceso, el negocio se borra de tu teléfono la próxima vez que abras la app con internet, pero tu correo y lo que hiciste siguen en el historial. Las copias o archivos que hayas guardado antes no se borran solos.</p>
+  <p><strong>Para dejar de compartir:</strong> el dueño abre Más &gt; Mis negocios &gt; Personas y pulsa «Dejar de compartir». El negocio y su historial se borran de la nube y de los teléfonos de los demás cuando abran la app con internet. En el teléfono del dueño se queda todo.</p>
+
+  <h2>4. Permisos del teléfono</h2>
   <ul>
     <li><strong>Cámara:</strong> solo para leer códigos de barras cuando abres el lector. La imagen se analiza en el teléfono; no se guarda ni se envía.</li>
     <li><strong>Vibración:</strong> para avisar de que un código se leyó.</li>
-    <li><strong>Internet:</strong> para entrar con Google y guardar o recuperar tus copias en Drive. También lo necesita el componente que muestra la app.</li>
+    <li><strong>Internet:</strong> para entrar con Google, guardar o recuperar tus copias en Drive y mantener al día los negocios compartidos. También lo necesita el componente que muestra la app.</li>
     <li><strong>Huella o rostro:</strong> los declara el componente de Google que permite entrar con tu cuenta. Vendelina no lee ni guarda tu huella ni tu rostro.</li>
   </ul>
   <p>Las fotos de productos las eliges tú una a una; la app no accede al resto de tu galería.</p>
 
-  <h2>4. Lo que sale del teléfono solo si tú lo pides</h2>
+  <h2>5. Lo que sale del teléfono solo si tú lo pides</h2>
   <ul>
     <li><strong>WhatsApp:</strong> al enviar un recibo o un recordatorio de deuda, Vendelina abre WhatsApp con el texto y, si lo guardaste, el teléfono del cliente. Tú decides si lo envías. Desde ahí se aplica la política de privacidad de WhatsApp.</li>
     <li><strong>Impresión:</strong> el recibo pasa al servicio de impresión que elijas en Android.</li>
     <li><strong>Copias en archivo y archivos CSV:</strong> se guardan donde tú elijas, incluida la nube si la escoges. <strong>No están cifrados</strong> y contienen los datos de tu negocio y de tus clientes: guárdalos en un lugar privado.</li>
   </ul>
 
-  <h2>5. Datos de tus clientes</h2>
-  <p>Si anotas nombres, teléfonos o deudas de otras personas, eres responsable de tener su permiso y de cumplir las leyes de protección de datos de tu país. Ten en cuenta que esos datos también van en las copias.</p>
+  <h2>6. Datos de tus clientes</h2>
+  <p>Si anotas nombres, teléfonos o deudas de otras personas, eres responsable de tener su permiso y de cumplir las leyes de protección de datos de tu país. Esos datos también van en las copias y, si compartes el negocio, se guardan en la nube, en Estados Unidos, y los ven las personas que invites. Tenlo en cuenta al pedir el permiso.</p>
 
-  <h2>6. Borrar tus datos</h2>
+  <h2>7. Borrar tus datos</h2>
   <p>Al desinstalar Vendelina, o al borrar sus datos en los ajustes de Android, se elimina todo lo que guarda la app en el teléfono. Las copias de Drive las borras tú: elimina la carpeta <strong>Vendelina</strong> y vacía la papelera. Lo mismo con los archivos que hayas guardado en otro sitio.</p>
-  <p>Vendelina no crea una cuenta propia para ti, así que no queda nada tuyo guardado en servidores de la app.</p>
+  <p><strong>Desinstalar la app no borra lo que hay en la nube.</strong> Si eres dueño de un negocio compartido, deja de compartirlo antes de desinstalar.</p>
+  <p><strong>Tu registro de acceso</strong> (nombre, correo y enlace a la foto): pide que se borre escribiendo a <a href="mailto:josecausil.jcm@gmail.com">josecausil.jcm@gmail.com</a> desde el correo con el que entras en Vendelina. Puedes pedir también que se borren los negocios compartidos de los que eres dueño, aunque ya no tengas la app. Según Google, los datos de acceso borrados desaparecen de sus sistemas y copias de respaldo en un máximo de 180 días.</p>
+  <p>Si solo eres una persona invitada, lo que anotaste pertenece al historial de ese negocio. Pide al dueño que lo borre o escribe a la dirección de contacto.</p>
 
-  <h2>7. Menores</h2>
+  <h2>8. Tus derechos</h2>
+  <p>Puedes pedir saber qué datos tuyos hay en la nube de Vendelina, corregirlos, borrarlos o retirar tu permiso, escribiendo a la dirección de contacto. Si tus datos los anotó un negocio que usa Vendelina, dirígete primero a ese negocio. En Colombia también puedes presentar una queja ante la <a href="https://www.sic.gov.co">Superintendencia de Industria y Comercio</a>.</p>
+
+  <h2>9. Menores</h2>
   <p>Vendelina está pensada para personas que llevan un negocio y no está dirigida a menores de 13 años.</p>
 
-  <h2>8. Cambios y contacto</h2>
-  <p>Si esta política cambia, se actualizará esta página con su fecha. Para preguntas, escribe a la dirección de contacto que aparece en la ficha de Vendelina en Google Play o, si entras con Google, en la pantalla donde das permiso a la app.</p>
+  <h2>10. Cambios y contacto</h2>
+  <p>Si esta política cambia, se actualizará esta página con su fecha.</p>
+  <p>Responsable de Vendelina: <strong>Jose Causil</strong>. Contacto: <a href="mailto:josecausil.jcm@gmail.com">josecausil.jcm@gmail.com</a>.</p>
+  <p>Google trata los datos de Firebase y Drive según la <a href="https://policies.google.com/privacy">política de privacidad de Google</a> y la <a href="https://firebase.google.com/support/privacy">información de privacidad de Firebase</a>.</p>
 </main>
 </body>
 </html>
